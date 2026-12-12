@@ -1,0 +1,94 @@
+{
+  "profile": {
+    "firstName": "Aarav",
+    "lastName": "Sharma",
+    "preferredName": "",
+    "email": "aarav.sharma@example.com",
+    "phoneCountryCode": "+91",
+    "phone": "9876543210",
+    "address": {
+      "line1": "12 MG Road",
+      "line2": "",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "postalCode": "560001",
+      "country": "India"
+    },
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/aarav-sharma-example",
+      "github": "https://github.com/aarav-example",
+      "portfolio": "https://aarav.example.dev"
+    },
+    "education": [
+      {
+        "id": "edu1",
+        "school": "Northfield Institute of Technology",
+        "degree": "Bachelor of Technology",
+        "degreeLevel": "bachelor",
+        "fieldOfStudy": "Computer Science",
+        "startDate": "2023-08",
+        "endDate": "2027-05",
+        "expected": true,
+        "gpa": "8.7",
+        "gpaScale": "10",
+        "location": "Bengaluru, India"
+      }
+    ],
+    "experience": [
+      {
+        "id": "exp1",
+        "company": "Acme Robotics",
+        "title": "Software Engineering Intern",
+        "location": "Hyderabad, Telangana, India",
+        "startDate": "2026-05",
+        "endDate": "",
+        "current": true,
+        "description": "Built ROS tooling for warehouse robots."
+      },
+      {
+        "id": "exp2",
+        "company": "Bluefin Analytics",
+        "title": "Data Science Intern",
+        "location": "Pune, Maharashtra, India",
+        "startDate": "2025-12",
+        "endDate": "2026-02",
+        "current": false,
+        "description": "Forecasting models for retail demand."
+      },
+      {
+        "id": "exp3",
+        "company": "Cedar Labs",
+        "title": "Web Development Intern",
+        "location": "Mumbai, Maharashtra, India",
+        "startDate": "2025-05",
+        "endDate": "2025-07",
+        "current": false,
+        "description": "React dashboards for internal tools."
+      }
+    ],
+    "skills": ["Python", "TypeScript", "React", "SQL", "Kubernetes"]
+  },
+  "answers": [
+    {
+      "id": "a1",
+      "question": "Are you legally authorized to work in the United States?",
+      "answer": "No",
+      "category": "work-authorization",
+      "country": "United States"
+    },
+    {
+      "id": "a2",
+      "question": "Will you now or in the future require visa sponsorship to work in the United States?",
+      "answer": "Yes",
+      "category": "sponsorship",
+      "country": "United States"
+    },
+    {
+      "id": "a3",
+      "question": "How did you hear about us?",
+      "answer": "LinkedIn",
+      "category": "general",
+      "country": ""
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "JobFill – Application Autofill",
+  "version": "1.0.0",
+  "description": "Fill Workday, Greenhouse and other job applications from a profile stored only on this device.",
+  "action": { "default_popup": "popup.html", "default_title": "JobFill" },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "permissions": ["storage", "activeTab", "scripting"],
+  "optional_host_permissions": ["https://*/*", "http://*/*"],
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+}

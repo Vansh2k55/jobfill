@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>JobFill</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <strong>JobFill</strong>
+    <a id="edit-profile" href="#">My Profile</a>
+  </header>
+  <p id="profile-warning" class="warn" hidden>Your profile is empty. Open <b>My Profile</b> and save your details first.</p>
+  <button id="fill" class="primary">Fill this page</button>
+  <label class="toggle">
+    <input type="checkbox" id="auto" />
+    <span>Automatically fill on this site</span>
+  </label>
+  <p id="site" class="muted"></p>
+  <section id="result" hidden>
+    <p id="stats"></p>
+    <div id="attention"></div>
+  </section>
+  <p id="error" class="error" hidden></p>
+  <p class="muted small">Next, Review and Submit are always left to you.</p>
+  <script src="popup.js"></script>
+</body>
+</html>

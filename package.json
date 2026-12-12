@@ -1,0 +1,28 @@
+{
+  "name": "jobfill-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome MV3 extension that autofills Workday, Greenhouse and other job applications from a locally stored profile.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:forms": "node scripts/build-forms.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run typecheck && npm run build && npm run build:forms && vitest run",
+    "test:unit": "vitest run tests/unit",
+    "serve:forms": "node scripts/serve-forms.mjs"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.12",
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.2.0",
+    "playwright-core": "^1.66.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

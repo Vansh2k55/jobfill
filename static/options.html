@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>JobFill · My Profile</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <main>
+    <header class="top">
+      <div>
+        <h1>My Profile</h1>
+        <p class="muted">Stored only in this browser (chrome.storage.local). Nothing is uploaded anywhere.</p>
+      </div>
+      <div class="actions">
+        <button id="export" type="button">Export JSON</button>
+        <label class="button">Import JSON<input id="import" type="file" accept="application/json" hidden /></label>
+        <button id="save" type="button" class="primary">Save</button>
+      </div>
+    </header>
+    <p id="status" role="status"></p>
+    <div id="app"></div>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>
